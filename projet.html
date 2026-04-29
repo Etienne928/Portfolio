@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <title>Portfolio – Mes projets</title>
+    <link rel="stylesheet" href="styleportfolio.css">
+    <script src="projet.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="Home">
+            <a href="index.html"><img src="home.png" width="45" height="45"></a>
+        </div>
+        <a href="compétences.html" class="chemin1">Mes compétences</a>
+        <a href="parcours.html" class="chemin1">Mon parcours</a>
+        <a href="projet.html" class="chemin1" style="width:160px;">Mes projets</a>
+        <a href="interet.html" class="chemin1" style="width:160px;">Mes intêrets</a>
+        <a href="contact.html" class="chemin1">Me contacter</a>
+        
+    </nav>
+
+    <div class="Bloc">
+        <div class="Image">
+            <img id="monImage" src="projet.jpg" width="550" height="550">
+        </div>
+        <div class="description-section">
+            <p id="description-test">Cliquez sur une image</p>
+        </div>
+    </div>
+    <div class="boutons-projets" >
+    <p>
+        <button class="button-projet" type="button" onclick="projet(1)">Projet robot</button>
+        <button class="button-projet" type="button" onclick="projet(2)">Construction d'une maquette</button>
+        <button class="button-projet" type="button" onclick="projet(3)">Projet Solidaire</button>
+    </p>
+    </div>
+
+</body>
+</html>
